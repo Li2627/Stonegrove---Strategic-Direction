@@ -1,1 +1,0 @@
-# Stonegrove---Strategic-Direction
